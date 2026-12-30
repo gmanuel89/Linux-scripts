@@ -9,7 +9,7 @@ sudo apt install -y openssh-server # samba smbclient
 sudo apt install -y ttf-mscorefonts-installer fonts-noto fonts-crosextra-carlito fonts-crosextra-caladea fonts-croscore fonts-firacode fonts-inter
 sudo apt purge -y 'libreoffice*'
 sudo apt install -y vim
-sudo apt purge -y firefox-esr
+#sudo apt purge -y firefox-esr
 sudo apt install -y gstreamer1.0-tools gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly libavcodec-extra gstreamer1.0-libav ffmpeg
 ## Only for MacBook Pro
 if grep -qi apple /sys/class/dmi/id/sys_vendor 2>/dev/null; then
